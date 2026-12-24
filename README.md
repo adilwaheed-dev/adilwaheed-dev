@@ -68,11 +68,21 @@ Hi! I'm **Adil Waheed**, an aspiring Full-Stack Developer passionate about techn
 
 ---
 
-### CURRENT MISSION
+
+## 🎯 CURRENT MISSION
 
 ```text
-
+[ACTIVE]  Mastering JavaScript fundamentals
+[ACTIVE]  Strengthening problem-solving skills
+[ACTIVE]  Building practical JavaScript projects
+[NEXT]    Advancing into React.js
+[UPCOMING] Becoming a Full-Stack MERN Developer
 ```
+
+<p align="center">
+  <i>MISSION STATUS: IN PROGRESS</i>
+</p>
+
 
 ---
 
