@@ -115,9 +115,36 @@ Hi! I'm **Adil Waheed**, an aspiring Full-Stack Developer passionate about techn
 
 ---
 
-### FEATURED PROJECTS
 
-*Coming soon — more projects are under development.*
+---
+
+## 🚀 FEATURED PROJECTS
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>💡 Mixed Messages</h3>
+      <p>A Vanilla JavaScript application that generates random inspirational messages.</p>
+      <p><b>Tech:</b> JavaScript, Node.js</p>
+      <a href="https://github.com/adilwaheed-dev/Mixed-Messages">
+        View Repository →
+      </a>
+    </td>
+    <td width="50%">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>A personal developer portfolio showcasing my skills, projects and journey.</p>
+      <p><b>Tech:</b> React, Vite, Tailwind CSS</p>
+      <a href="https://github.com/adilwaheed-dev/portfolio-dev">
+        View Repository →
+      </a>
+      <br/>
+      <a href="https://portfolio-dev-ruby-eta.vercel.app">
+        Live Website →
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 ---
 
