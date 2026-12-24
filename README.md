@@ -1,8 +1,14 @@
 <!-- ADIL.SYS PROFILE -->
 
+
 <p align="center">
-  <img src="assets/adil-sys-banner.svg" width="100%" alt="ADIL.SYS Developer Interface"/>
+  <img
+    src="https://raw.githubusercontent.com/adilwaheed-dev/adilwaheed-dev/main/assets/adil-sys-banner.svg"
+    width="100%"
+    alt="ADIL.SYS Developer Interface"
+  />
 </p>
+
 
 <h3 align="center">
   FULL-STACK DEVELOPER IN PROGRESS
