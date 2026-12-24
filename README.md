@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/adilwaheed-dev/adilwaheed-dev/main/assets/adil-sys-banner.svg"
+    src="./assets/adil-sys-banner.svg"
     width="100%"
     alt="ADIL.SYS Developer Interface"
   />
