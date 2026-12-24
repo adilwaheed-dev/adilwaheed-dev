@@ -11,7 +11,7 @@
 
 
 <h3 align="center">
-  FULL-STACK DEVELOPER IN PROGRESS
+  FULL-STACK MERN DEVELOPER
 </h3>
 
 <p align="center">
@@ -20,7 +20,7 @@
 
 ---
 
-### // 01. ABOUT ME
+### ABOUT ME
 
 Hi! I'm **Adil Waheed**, an aspiring Full-Stack Developer passionate about technology and building useful digital experiences.
 
@@ -31,7 +31,7 @@ Hi! I'm **Adil Waheed**, an aspiring Full-Stack Developer passionate about techn
 
 ---
 
-### // 02. TECHNOLOGY ARSENAL
+### TECHNOLOGY ARSENAL
 
 **Languages & Frontend**
 
@@ -47,7 +47,7 @@ Git · GitHub · VS Code
 
 ---
 
-### // 03. CURRENT MISSION
+### CURRENT MISSION
 
 ```text
 
@@ -55,13 +55,13 @@ Git · GitHub · VS Code
 
 ---
 
-### // 04. FEATURED PROJECTS
+### FEATURED PROJECTS
 
 *Coming soon — more projects are under development.*
 
 ---
 
-### // 05. CONNECT
+### CONNECT
 
 <p align="center">
   <a href="https://github.com/adilwaheed-dev">
