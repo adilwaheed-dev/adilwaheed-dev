@@ -76,6 +76,35 @@ Hi! I'm **Adil Waheed**, an aspiring Full-Stack Developer passionate about techn
 
 ---
 
+
+---
+
+## 📊 GITHUB INTELLIGENCE
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=adilwaheed-dev&show_icons=true&bg_color=080E1B&title_color=39A9FF&text_color=91A5C5&icon_color=39A9FF&border_color=1E3A5F&hide_border=true"
+    height="180"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=adilwaheed-dev&layout=compact&bg_color=080E1B&title_color=39A9FF&text_color=91A5C5&border_color=1E3A5F&hide_border=true"
+    height="180"
+    alt="Most Used Languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=adilwaheed-dev&background=080E1B&border=1E3A5F&stroke=39A9FF&ring=39A9FF&fire=39A9FF&currStreakNum=E8EEF8&sideNums=E8EEF8&currStreakLabel=91A5C5&sideLabels=91A5C5&dates=91A5C5&hide_border=true"
+    width="80%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+
+---
+
 ### FEATURED PROJECTS
 
 *Coming soon — more projects are under development.*
