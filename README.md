@@ -167,19 +167,21 @@ Hi! I'm **Adil Waheed**, an aspiring Full-Stack Developer passionate about techn
 
 ---
 
-<p align="center">
-  <b>LEARN // BUILD // EVOLVE</b>
-</p>
-
-<p align="center">
-  Thanks for visiting my profile! 
-</p>
 
 ---
 
 <p align="center">
-  <i>LEARN // BUILD // EVOLVE</i>
+  <b>ADIL WAHEED</b>
+  <br/>
+  <sub>LEARN // BUILD // EVOLVE</sub>
+  <br/><br/>
+  <i>Building skills. Creating solutions. Moving forward.</i>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/SYSTEM%20STATUS-ONLINE-39A9FF?style=for-the-badge&labelColor=080E1B" alt="System Status Online"/>
 </p>
+
+---
+
 
 <!--
 **adilwaheed-dev/adilwaheed-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
