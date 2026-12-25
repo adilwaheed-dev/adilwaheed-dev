@@ -11,7 +11,7 @@
 
 
 <h3 align="center">
-  FULL-STACK MERN DEVELOPER
+  ASPIRING FULL-STACK MERN DEVELOPER
 </h3>
 
 <p align="center">
