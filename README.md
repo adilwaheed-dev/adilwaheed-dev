@@ -177,7 +177,6 @@ Hi! I'm **Adil Waheed**, an aspiring Full-Stack Developer passionate about techn
   <br/><br/>
   <i>Building skills. Creating solutions. Moving forward.</i>
   <br/><br/>
-  <img src="https://img.shields.io/badge/SYSTEM%20STATUS-ONLINE-39A9FF?style=for-the-badge&labelColor=080E1B" alt="System Status Online"/>
 </p>
 
 ---
